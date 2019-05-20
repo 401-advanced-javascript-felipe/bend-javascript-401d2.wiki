@@ -1,4 +1,4 @@
-##Top important points of each reading
+## Top important points of each reading
 ### Eloquent JS - Chapter 20 - Node
 * When require is called, Node has to resolve the given string to an actual
 file that it can load.
