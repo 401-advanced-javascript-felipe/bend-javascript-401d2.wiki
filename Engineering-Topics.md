@@ -12,5 +12,3 @@ As much as 70% of our time should be spent in steps 1-3.
 
 * The truth is, most people value their time at far, far less than it’s worth. They say yes to things they have no business doing. They give away their talents, attention, and effort to others who take, take, take. They spend hours watching low-quality television and social media when they should be productive and effective.
 > “Busyness” Isn’t a Badge of Honor; It’s a Sign of Weakness - “Being busy is a form of mental laziness.” -Tim Ferriss
-
-## [How to think like a programmer — lessons in problem solving](https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/)
