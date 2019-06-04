@@ -19,7 +19,7 @@ ExpressJS provides a simple API for doing just that. We won't cover the details 
 ### What Is Swagger?
 *Swagger is a set of open-source tools built around the OpenAPI Specification that can help you design, build, document and consume REST APIs. 
 
-`openapi: 3.0.0
+```openapi: 3.0.0
 info:
   title: Sample API
   description: Optional multiline or single-line description in [CommonMark](http://commonmark.org/help/) or HTML.
@@ -42,4 +42,4 @@ paths:
               schema: 
                 type: array
                 items: 
-                  type: string`
+                  type: string```
