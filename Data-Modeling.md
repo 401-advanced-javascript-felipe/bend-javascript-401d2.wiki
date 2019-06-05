@@ -6,9 +6,9 @@
   * MS-SQL Server Express Edition
   * Oracle Express Edition
 * NoSQL Database Examples
- * MongoDB
- * CouchDB
- * Redis
+  * MongoDB
+  * CouchDB
+  * Redis
 
 
 [NOSQL DATA MODELING TECHNIQUES](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
