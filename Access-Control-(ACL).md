@@ -7,8 +7,8 @@
 ## [Learn about Role-Based Access Control (RBAC)](https://support.rackspace.com/how-to/overview-role-based-access-control-rbac/)
 
 * What types of users does RBAC have?
- * Account owner - The account owner is the primary contact for the account and has full permissions to execute all capabilities for every product available. Each account has a single account owner.
- * Account user - The account user is a user who has been added by the account owner and has been assigned to specific product or account roles.
+  * Account owner - The account owner is the primary contact for the account and has full permissions to execute all capabilities for every product available. Each account has a single account owner.
+  * Account user - The account user is a user who has been added by the account owner and has been assigned to specific product or account roles.
 * What actions are restricted to the account owner?
   * Create new users, modify existing users, and delete users.
   * Make changes to contacts, including the billing contact.
