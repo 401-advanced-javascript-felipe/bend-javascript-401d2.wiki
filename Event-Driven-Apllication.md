@@ -8,7 +8,7 @@
 * Node.js natively provides us with a useful module called EventEmitter that allows us to get started incorporating Event-Driven Programming in our project right away.
 * Imagine we’re creating a chat room. We want to alert everyone when a new user joins the chat room. We’ll need an event listener for a userJoined event. First, we’ll write a function that will act as our event listener, then we can use EventEmitters on method to set the listener.
 
-`const EventEmitter = require('events').EventEmitter;
+```const EventEmitter = require('events').EventEmitter;
 const chatRoomEvents = new EventEmitter;
 
 function userJoined(username){
@@ -17,4 +17,4 @@ function userJoined(username){
 }
 
 // Run the userJoined function when a 'userJoined' event is triggered.
-chatRoomEvents.on('userJoined', userJoined);`
+chatRoomEvents.on('userJoined', userJoined);```
