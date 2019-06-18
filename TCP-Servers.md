@@ -1,0 +1,10 @@
+## [TCP (Transmission Control Protocol) Explained](https://www.lifewire.com/tcp-transmission-control-protocol-3426736)
+* TCP (Transmission Control Protocol) is an important network protocol that is used in the transmission of data over networks. A protocol, in the context of networks, is a set of rules and procedures that govern how the transmission of data is carried out so that everyone in the whole world, independent of the location, software or hardware used, does the thing the same way.
+* TCP is, therefore, responsible for ensuring reliability during transmission. A reliable data transmission is one in which the following requirements are met. Scenarios are given to better understand the concept. 
+  * All the packets reach the destination, that is no packet is lost. You don't want letters or sentences missing when you send your email or instant messages.
+  * There is no such delay that would affect data quality. You want your conversation during your VoIP call or streaming audio to be consistent, failing which the spoken words would be unrecognizable. 
+  * All data packets are reassembled in order. You want your words in a sentence of your email to be in the order you wrote them. Else, the deer may eat the lion instead of the more natural converse.
+
+## [TCP (Transmission Control Protocol)](https://searchnetworking.techtarget.com/definition/TCP)
+* TCP is a connection-oriented protocol, which means a connection is established and maintained until the application programs at each end have finished exchanging messages. 
+* Retransmissions and the need to reorder packets after they arrive can introduce latency in a TCP stream. Highly time-sensitive applications like voice over IP (VoIP) and streaming video generally rely on a transport like User Datagram Protocol (UDP) that reduces latency and jitter (variation in latency) by not worrying about reordering packets or getting missing data retransmitted.  
