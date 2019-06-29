@@ -11,6 +11,9 @@ ReactDOM.render(
 
 ## [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
 * It is called JSX, and it is a syntax extension to JavaScript.
+```React
+const element = <h1>Hello, world!</h1>;
+```
 * Why JSX?
   * React embraces the fact that rendering logic is inherently coupled with other UI logic: how events are handled, how the state changes over time, and how the data is prepared for display.
 ```Javascript
@@ -21,4 +24,4 @@ ReactDOM.render(
   element,
   document.getElementById('root')
 );
-'```
+```
