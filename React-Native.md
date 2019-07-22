@@ -6,7 +6,8 @@ Assuming that you have Node 10+ installed, you can use npm to install the Expo C
 
 Then run the following commands to create a new React Native project called "AwesomeProject":
 
-```expo init AwesomeProject
+```
+expo init AwesomeProject
 cd AwesomeProject
 ```
 npm start # you can also use: expo start
@@ -17,3 +18,20 @@ Install the Expo client app on your iOS or Android phone and connect to the same
 
 ### Modifying your app
 Now that you have successfully run the app, let's modify it. Open App.js in your text editor of choice and edit some lines. The application should reload automatically once you save your changes.
+
+## [React Tutorial](https://facebook.github.io/react-native/docs/tutorial)
+Hello World in React Native
+```Js
+import React, { Component } from 'react';
+import { Text, View } from 'react-native';
+
+export default class HelloWorldApp extends Component {
+  render() {
+    return (
+      <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+        <Text>Hello, world!</Text>
+      </View>
+    );
+  }
+}
+```
